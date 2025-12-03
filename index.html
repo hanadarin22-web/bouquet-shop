@@ -1,0 +1,766 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tHe DaiLY flOwers</title>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+  body {
+    background: url("https://i.pinimg.com/736x/5e/dc/f0/5edcf0c3360e87c3b9f6193954949009.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+    /* NAVBAR */
+    .navbar {
+      width: 100%;
+      padding: 12px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: #ffffff;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+      z-index: 100;
+    }
+
+    .navbar h1 {
+      font-size: 40px;
+      font-weight: 400;
+      font-family: "Great Vibes", cursive;
+      color: #ea0979;
+    }
+h2 {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      font-size: 16px;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #ea0979;
+    }
+
+    /* HOME SECTION */
+    .home {
+      width: 100%;
+      padding: 150px 8% 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    .home-text h2 {
+      font-family: "Great Vibes", cursive;
+      font-size: 70px;
+      font-weight: 500;
+      color: #ea0979;
+      line-height: 1.1;
+    }
+
+    .home-text h4 {
+      margin-top: 10px;
+      font-size: 24px;
+      color: #109d3c;
+      font-weight: 500;
+      font-family: "Quicksand", sans-serif;
+    }
+
+    .home-text p {
+      margin-top: 15px;
+      font-size: 15px;
+      font-family: "Quicksand", sans-serif;
+      color: #1db02c;
+      line-height: 1.6;
+    }
+
+    .btn {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ea0979;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ea0979;
+    }
+
+    .home img {
+      width: 380px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      width: 100%;
+      padding: 120px 8% 80px;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+    }
+
+    .about-img img {
+      width: 420px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+
+    .about-text h2 {
+      font-family: "Great Vibes", cursive;
+      font-size: 70px;
+      font-weight: 400;
+      color: #ea0979;
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      font-family: "Quicksand", sans-serif;
+      font-size: 17px;
+      color: #333;
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <h1>made with love</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#review">Review</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+<!-- CART ICON -->
+  <div class="cart">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</nav>
+
+cart {
+  font-size: 17px;
+  font-weight: 600;
+  color: #ea0979; /* pink gonjreng */
+  cursor: pointer;
+}
+
+#cart-count {
+  font-size: 18px;
+  margin-left: 5px;
+  color: #1db02c; /* hijau terang */
+}
+
+  </nav>
+
+  <section id="home" class="home">
+    <div class="home-text">
+      <h2>THe   DaiLY   flOwers</h2>
+
+      <h4>Fresh blooms, delivered daily.</h4>
+      <p>Simple, seasonal, and always beautiful.  
+Your little flower shop for everyday magic ♡</p>
+      <a class="btn" href="#products">Shop Now</a>
+    </div>
+
+    <img src="https://i.imgur.com/hy80XRA.jpeg" alt="flower">
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <div class="about-container">
+
+      <div class="about-img">
+        <img src="https://i.pinimg.com/1200x/93/cc/51/93cc51912b3ed3d80f8d08887f1471cc.jpg" alt="about flowers">
+      </div>
+
+      <div class="about-text">
+        <h2>About Us ♡</h2>
+        <p>
+          Welcome to tHe DaiLY flOwers — just a cozy little flower shop for your everyday blooms 🌼
+we believe flowers shouldn’t be saved only for special moments 🍃
+sometimes a small bouquet is enough to brighten your day ✨
+steady your thoughts, and make life feel a little softer 🌿 
+        </p>
+
+        <p>
+          Our arrangements are simple, fresh, and made with love —  
+          just like the feeling of receiving flowers from someone who truly cares.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
+
+<!-- PRODUCTS SECTION -->
+<section id="products" class="products">
+  <h2 class="section-title">Our Products</h2>
+  <p class="section-subtitle">Fresh blooms picked with love</p>
+
+  <div class="product-container">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/5d/32/82/5d3282c2efdb30df29e88b07b32d4935.jpg" alt="product 1">
+      <h3>Pink Peony</h3>
+      <p>Soft pink peonies for sweet moments.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/5b/60/ab/5b60ab3f41e802bd4cce8fdf5c7b0e6b.jpg" alt="product 2">
+      <h3>Daisy Dream</h3>
+      <p>Bright daisies to lighten your day.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/f1/9d/44/f19d4457de443318fbdcbd84f23d20ea.jpg" alt="product 3">
+      <h3>Lavender Bliss</h3>
+      <p>Soft lavender bouquet with a calming scent.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/33/68/e6/3368e6c236e3de69c81c5d674590358c.jpg" alt="product 4">
+      <h3>Rose Garden</h3>
+      <p>Classic red roses full of love.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 5 -->
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/bf/eb/a1/bfeba1b9e31fa19c9074d13351908bb5.jpg" alt="product 5">
+      <h3>Baby Breath</h3>
+      <p>Soft white bouquet, minimal & dreamy.</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 6 -->
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/75/a6/ac/75a6ac89078d1e36d5d0045377600a94.jpg" alt="product 6">
+      <h3>Pastel Harmony</h3>
+      <p>Mixed pastel blooms for gentle moods.</p>
+      <button>Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<style>
+/* PRODUCT SECTION */
+.products {
+  padding: 120px 8% 80px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: "Great Vibes", cursive;
+  font-size: 70px;
+  font-weight: 400;
+  color: #ea0979;
+}
+
+.section-subtitle {
+  font-family: "Quicksand", sans-serif;
+  color: #1db02c;
+  font-size: 18px;
+  margin-bottom: 50px;
+}
+
+/* GRID 3 x 3 */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #ea0979;
+}
+
+.product-card p {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.product-card button {
+  background: #ea0979;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-card button:hover {
+  background: #c50765;
+}
+</style>
+
+<!-- ===================== REVIEW SECTION + SLIDER ===================== -->
+<style>
+  .review-section {
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .review-section h2 {
+    font-size: 70px;
+    font-weight: 400;
+    color: #ea0979;
+    font-family: "Great Vibes", cursive;
+    margin-bottom: 40px;
+  }
+
+  .review-wrapper {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  /* SLIDES CONTAINER */
+  .review-slider {
+    display: flex;
+    transition: 0.5s ease;
+    width: 200%; /* karena ada 2 slide */
+  }
+
+  /* PER SLIDE = 2 kotak */
+  .slide {
+    width: 50%; /* 2 slide = 50% per slide */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 10px;
+  }
+
+  /* REVIEW CARD */
+  .review-box {
+    background: #ffffff;
+    border: 2px solid #ea0979;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+
+  .stars {
+    color: #FFD700;
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .review-text {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .reviewer {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1db02c;
+  }
+
+  /* BUTTON NEXT PREV */
+  .btn-prev, .btn-next {
+    background: #ea0979;
+    border: none;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .btn-prev { left: -10px; }
+  .btn-next { right: -10px; }
+
+  .btn-prev:hover, .btn-next:hover {
+    background: #c10764;
+  }
+</style>
+
+<section class="review-section" id="review">
+  <h2>Customer Reviews</h2>
+
+  <div class="review-wrapper">
+    
+    <button class="btn-prev">&#10094;</button>
+    <button class="btn-next">&#10095;</button>
+
+    <div class="review-slider" id="slider">
+
+      <!-- SLIDE 1 -->
+      <div class="slide">
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">Buketnya cantik bangeeet, fresh dan wangi! Pengemasannya juga rapi banget. Love!</p>
+          <p class="reviewer">— Alisha</p>
+        </div>
+
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">Perfect gift! Temen aku suka banget. Makasih udah bikin hari dia lebih ceria ♡</p>
+          <p class="reviewer">— Nabila</p>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="slide">
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐</div>
+          <p class="review-text">Warnanya lembut dan cantik di mata. Cocok bgt buat dekor kamar aku!</p>
+          <p class="reviewer">— Rere</p>
+        </div>
+
+        <div class="review-box">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">Fresh flowers + fast delivery = perfect combo! Bakal repeat order!</p>
+          <p class="reviewer">— Keisha</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  const slider = document.getElementById("slider");
+  const btnPrev = document.querySelector(".btn-prev");
+  const btnNext = document.querySelector(".btn-next");
+
+  let position = 0; // 0 = slide 1, -50% = slide 2
+
+  btnNext.onclick = () => {
+    position = -50;
+    slider.style.transform = "translateX(" + position + "%)";
+  }
+
+  btnPrev.onclick = () => {
+    position = 0;
+    slider.style.transform = "translateX(" + position + "%)";
+  }
+</script>
+
+<!-- ===================== CONTACT SECTION ===================== -->
+
+ <style>
+  .contact-section {
+    padding: 100px 8%;
+   
+  }
+
+  .contact-title {
+    text-align: center;
+    font-size: 70px;
+    font-weight: 400;
+    font-family: "Great Vibes", cursive;
+    color: #ea0979;
+    margin-bottom: 50px;
+  }
+
+  .contact-container {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  /* LEFT SIDE – CONTACT INFO */
+  .contact-info {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    border: 2px solid #ea0979;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center; /* supaya foto dan teks center */
+  }
+
+  .owner-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 2px solid #ea0979;
+  }
+
+  .contact-info h3 {
+    font-size: 28px;
+    font-family: "Quicksand", sans-serif;
+    color: #ea0979;
+    margin-bottom: 20px;
+  }
+
+  .info-box {
+    margin-bottom: 25px;
+  }
+
+  .info-box p {
+    font-size: 15px;
+    color: #333;
+    margin-top: 5px;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .info-icon {
+    font-size: 25px;
+    color: #1db02c;
+    margin-right: 8px;
+  }
+
+  /* RIGHT SIDE – FORM */
+  .contact-form {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    border: 2px solid #ea0979;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+
+  .contact-form label {
+    font-family: "Quicksand", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ea0979;
+  }
+
+  .contact-form input, 
+  .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 2px solid #ea0979;
+    border-radius: 12px;
+    font-family: "Poppins", sans-serif;
+    outline: none;
+  }
+
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    border-color: #1db02c;
+  }
+
+  .contact-btn {
+    background: #ea0979;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s;
+  }
+
+  .contact-btn:hover {
+    background: #c10764;
+  }
+
+  /* RESPONSIVE */
+  @media(max-width: 850px) {
+    .contact-container {
+      flex-direction: column;
+    }
+  }
+</style>
+
+<section id="contact" class="contact-section">
+  <h2 class="contact-title">Contact Us</h2>
+
+  <div class="contact-container">
+
+    <!-- LEFT CONTACT INFO -->
+    <div class="contact-info">
+      <!-- FOTO PEMILIK -->
+      <img src="https://i.pinimg.com/736x/49/21/7a/49217a653243db7cbd3b9ddcdc04fd08.jpg" alt="Owner" class="owner-photo">
+
+      <h3>Get in Touch</h3>
+
+      <div class="info-box">
+        <span class="info-icon">📍</span>
+        <p>Jl. mawar 25, jati asih, Bekasi.</p>
+      </div>
+
+      <div class="info-box">
+        <span class="info-icon">📞</span>
+        <p>+62 812 3456 7890</p>
+      </div>
+
+      <div class="info-box">
+        <span class="info-icon">📧</span>
+        <p>thedailyflowers@email.com</p>
+      </div>
+
+      <div class="info-box">
+        <span class="info-icon">🌸</span>
+        <p>@thelyflowers (Instagram)</p>
+      </div>
+
+      <div class="info-box">
+        <span class="info-icon">💬</span>
+        <p>Chat via line</p>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <form class="contact-form">
+      <label>Nama</label>
+      <input type="text" placeholder="Masukkan nama kamu">
+
+      <label>Email</label>
+      <input type="email" placeholder="Masukkan email aktif">
+
+      <label>Pesan</label>
+      <textarea rows="5" placeholder="Tulis pesan kamu disini..."></textarea>
+
+      <button class="contact-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<div id="cart-popup" style="display:none; position:fixed; top:60px; right:20px; width:250px; background:white; border:2px solid #ea0979; border-radius:12px; padding:15px; box-shadow:0 4px 15px rgba(0,0,0,0.2);">
+  <h4>Your Cart</h4>
+  <ul id="cart-items" style="list-style:none; padding-left:0; margin:10px 0;"></ul>
+  <p id="empty-msg">Keranjang masih kosong 😅</p>
+</div>
+
+<script>
+const cartPopup = document.getElementById("cart-popup");
+const cartItemsList = document.getElementById("cart-items");
+const emptyMsg = document.getElementById("empty-msg");
+const cartCount = document.getElementById("cart-count");
+
+// array untuk menyimpan item
+let cartItems = [];
+
+// ambil semua tombol Add to Cart
+const cartButtons = document.querySelectorAll(".product-card button");
+
+cartButtons.forEach((btn, index) => {
+  btn.addEventListener("click", () => {
+    const productCard = btn.parentElement;
+    const productName = productCard.querySelector("h3").innerText;
+
+    // tambahkan ke array
+    cartItems.push(productName);
+
+    // update keranjang popup
+    updateCartPopup();
+
+    // ubah tombol
+    btn.innerText = "Added ✓";
+    btn.style.background = "#1db02c";
+    btn.style.cursor = "default";
+    btn.disabled = true;
+
+    // tampilkan popup sebentar
+    cartPopup.style.display = "block";
+    setTimeout(() => {
+      cartPopup.style.display = "none";
+    }, 2000);
+  });
+});
+
+function updateCartPopup() {
+  cartItemsList.innerHTML = "";
+
+  if(cartItems.length === 0) {
+    emptyMsg.style.display = "block";
+  } else {
+    emptyMsg.style.display = "none";
+    cartItems.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = item;
+      cartItemsList.appendChild(li);
+    });
+  }
+
+  // update count di navbar
+  cartCount.innerText = cartItems.length;
+}
+</script>
